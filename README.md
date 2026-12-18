@@ -11,3 +11,7 @@ Displays the active build in the window title and includes available daemon trac
 ## Build 10003
 
 Adds a Check for updates button to the StreetGo header with build number, availability and restart status.
+
+## Build 10004
+
+Routes Windows daemon progress to a separate output stream if a hidden console reports an invalid handle or Errno 22. Device errors still reach the operator. The console failure was reproduced with a simulated handle. Physical motor recovery has not been verified.
